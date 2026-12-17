@@ -321,6 +321,13 @@ Source: https://attack.mitre.org/
 
 Full guide on the web: https://certbite.pages.dev/isaca-ccs/guide/?src=github
 
+## More free study guides: UK construction and security exams
+
+- [CITB MAP test study guide 2026/27: pass mark, format and key topics](https://certbite.pages.dev/citb-map/?src=github)
+- [SIA Door Supervisor exam study guide 2026/27: units, pass marks and key topics](https://certbite.pages.dev/sia-door-supervisor/?src=github)
+- [SMSTS exam study guide 2026/27: pass mark, format and key topics](https://certbite.pages.dev/smsts/?src=github)
+- [CSCS HS&E test: free diagnostic quiz](https://certbite.pages.dev/cscs/?src=github)
+
 ## License and disclaimer
 
 Content licensed under [CC BY 4.0](LICENSE): share and adapt it with attribution to CertBite (Rayan Alami).
